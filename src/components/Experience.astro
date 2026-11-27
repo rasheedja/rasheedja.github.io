@@ -48,6 +48,14 @@ const { jobs, title } = Astro.props;
                 </p>
               </div>
             </div>
+            {job.note && (
+              <p
+                class="mt-2 text-sm italic"
+                style="color: var(--color-text-muted);"
+              >
+                {job.note}
+              </p>
+            )}
             <ul class="mt-4 space-y-2">
               {job.highlights.map((highlight) => (
                 <li

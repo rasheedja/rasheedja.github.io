@@ -25,3 +25,5 @@ pnpm-debug.log*
 
 # vcs
 .jj/
+# local agent task files
+.pi/

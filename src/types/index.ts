@@ -23,6 +23,7 @@ export interface Job {
   startDate: string;
   endDate: string;
   current: boolean;
+  note?: string;
   highlights: string[];
 }
 

@@ -9,7 +9,7 @@
   "basics": {
     "name": "Junaid Rasheed",
     "label": "Software Engineer",
-    "summary": "Software Engineer specialising in Haskell and TypeScript. From 2025 to 2026 I worked on RealFi, a yield-bearing stablecoin on Cardano and Ethereum, first at Input Output and then at RealFi itself after it spun out and my role transferred with it. I owned a partner SDK, led smart-contract audit remediation, and built rewards, indexing, and treasury infrastructure. Previously led engineering teams at PRODA, delivering high-impact systems that drove measurable business outcomes. PhD in Computer Science with published research on automated verification of floating-point programs.",
+    "summary": "Software Engineer specialising in Haskell and TypeScript. From 2025 to 2026 I worked on RealFi, a yield-bearing stablecoin on Cardano and Ethereum, first at Input Output Global (IOG) and then at RealFi itself after it spun out and my role transferred with it. I owned a partner SDK, led smart-contract audit remediation, and built rewards, indexing, and treasury infrastructure. Previously led engineering teams at PRODA, delivering high-impact systems that drove measurable business outcomes. PhD in Computer Science with published research on automated verification of floating-point programs.",
     "email": "jrasheed178@gmail.com",
     "phone": "+44 77 414 85386",
     "location": "United Kingdom",
@@ -26,35 +26,24 @@
   },
   "work": [
     {
-      "company": "RealFi",
-      "position": "Software Engineer",
-      "location": "United Kingdom",
-      "startDate": "August 2026",
-      "endDate": "November 2026",
-      "current": false,
-      "highlights": [
-        "Owned the Partner SDK and engineering relationships with 10+ partner companies, shipping frequent releases with zero partner outages by classifying every change by its impact on partners, moving partners onto compatible releases before breaking changes shipped, publishing migration guides, and automating release tracking in Jira.",
-        "Prepared the rewards platform for its public mainnet launch by replacing Blockfrost with self-hosted Cardano indexing (cardano-node and db-sync with PostgreSQL on EC2 and gp3, deployed with CloudFormation and monitored with CloudWatch). Right-sizing halved the projected infrastructure cost, and running both sources side by side gave a cutover with no data gaps or downtime.",
-        "Led remediation of the audits of an EVM stablecoin ahead of its Ethereum mainnet launch: triaging findings, agreeing fixes with the team, delegating implementation, and reviewing each fix through QA and release. Every finding was resolved, and the contract test suite grew by over 20% to prevent regressions.",
-        "Strengthened security across the delivery pipeline, hardening CI workflows against injection, adding deploy-time checks on multisig governance and contract versions, and tightly scoping the credentials given to CI workers.",
-        "Led an overhaul of the internal treasury console, replacing separate per-network views with one view across Cardano and EVM, adding multisig propose-and-execute flows, and making on-chain status checks fail closed so operators never act on stale data.",
-        "Built a serverless service (AWS Lambda, EventBridge, CloudFormation) that automates treasury reserve movements within tightly scoped multisig permissions, with kill switches in SSM Parameter Store and alerting through CloudWatch, SNS, Sentry, and Slack."
-      ]
-    },
-    {
-      "company": "Input Output (IOHK)",
+      "company": "RealFi (via WorkCo UK Ltd)",
       "position": "Software Engineer",
       "location": "United Kingdom",
       "startDate": "July 2025",
-      "endDate": "August 2026",
+      "endDate": "November 2026",
       "current": false,
+      "note": "Joined Input Output Global (IOG) in July 2025; role transferred under TUPE in August 2026, with continuous employment.",
       "highlights": [
-        "Owned the design and delivery of RealFi's Partner SDK end to end, including its public API, network-aware versioning, release governance, automated publishing, testing, documentation, and partner engineering support. The SDK was adopted by several external partners.",
-        "Led the insourcing of RealFi's AWS platform, rebuilding CloudFormation stacks in a clean account and establishing the CI-gated mainnet deployment process. This removed external runtime dependencies and added reproducible artefacts, cold-start runbooks, and end-to-end alerting.",
-        "Built a rewards-event data platform processing on-chain and off-chain activity through S3, Dagster, Parquet, and Snowflake on minute-level schedules, with roughly five-minute end-to-end attribution latency, and extended identity resolution from single-key wallets to multisig actors.",
-        "Led a production-readiness assessment and rebuild of inherited EVM–Cardano bridge software, migrating eight validators from Plutus V2 to Aiken V3, implementing Ed25519, ECDSA, and Schnorr proof verification, and adding 200+ automated tests. The risk assessment informed the decision to pursue an alternative production architecture.",
-        "Developed a property-based test suite for Djed's Plutus smart contracts, generating hundreds of adversarial transaction scenarios with precise validator failure assertions.",
-        "Wrote the initial implementation of an EVM version of RealFi's stablecoin, including an ERC-4626 vault along with its indexing infrastructure, covering technology selection, data model design, and infrastructure setup. This was later adapted into the contracts for RealFi's Ethereum stablecoin."
+        "Owned RealFi's Partner SDK end to end, including the public API, network-aware versioning, release governance, automated publishing, testing, and documentation. Managed engineering relationships with 10+ partner companies, shipping frequent releases with zero partner outages by classifying every change by its impact on partners, moving partners onto compatible releases before breaking changes shipped, and publishing migration guides.",
+        "Led remediation of multiple external audits of the EVM stablecoin ahead of its Ethereum mainnet launch: triaging findings, agreeing fixes with the team, delegating implementation, and reviewing each fix through QA and release. Every finding was resolved, and the contract test suite grew by over 20% to prevent regressions.",
+        "Led the insourcing of RealFi's AWS platform, rebuilding CloudFormation stacks in a clean account and establishing the CI-gated mainnet deployment process with reproducible artefacts, cold-start runbooks, and end-to-end alerting. Later hardened the pipeline against CI injection, added deploy-time checks on multisig governance and contract versions, and tightly scoped CI credentials.",
+        "Built a rewards-event data platform on S3, Dagster, Parquet, and Snowflake with roughly five-minute end-to-end attribution latency, and extended identity resolution from single-key wallets to multisig actors.",
+        "Prepared the rewards platform for its public mainnet launch by replacing Blockfrost with self-hosted Cardano indexing (cardano-node and db-sync with PostgreSQL on EC2, deployed with CloudFormation and monitored with CloudWatch). Right-sizing halved the projected infrastructure cost, and a side-by-side cutover avoided any data gaps or downtime.",
+        "Led an overhaul of the internal treasury console, unifying mint and redemption workflows across Cardano and Ethereum with multisig propose-and-execute flows and fail-closed on-chain checks.",
+        "Built a serverless service (AWS Lambda, EventBridge, CloudFormation) that automates treasury reserve movements within tightly scoped multisig permissions, with SSM Parameter Store kill switches and alerting through CloudWatch, SNS, Sentry, and Slack.",
+        "Led a production-readiness assessment and rebuild of inherited EVM–Cardano bridge software, migrating eight validators from Plutus V2 to Aiken V3, implementing cryptographic proof verification, and adding 200+ automated tests. The risk assessment informed the choice of an alternative production architecture.",
+        "Wrote the initial implementation of an EVM version of RealFi's stablecoin, including an ERC-4626 vault and its indexing infrastructure, later adapted into the contracts for RealFi's Ethereum stablecoin.",
+        "Developed a property-based test suite for Djed's Plutus smart contracts, generating hundreds of adversarial transaction scenarios with precise validator failure assertions."
       ]
     },
     {
@@ -247,15 +236,15 @@
         },
         {
           "name": "Formal Verification",
-          "description": "Floating-point program verification, property-based testing"
+          "description": "PhD research in automated verification of floating-point programs, with experience in numerical proving, property-based testing, and protocol invariants"
         },
         {
           "name": "Full Stack Development",
-          "description": "4+ years professional experience"
+          "description": "5+ years of professional experience, primarily backend-focused, including maintaining and extending production React applications"
         },
         {
           "name": "Software Design",
-          "description": "Greenfield project architecture and implementation"
+          "description": "Designed greenfield systems end to end, from technology selection and data modelling to deployment"
         },
         {
           "name": "Security",
@@ -263,7 +252,7 @@
         },
         {
           "name": "AI-Assisted Development",
-          "description": "Orchestrating implementor and reviewer coding agents, with human review, QA and merge decisions"
+          "description": "Claude Code, Codex, and DeepSeek-based agents; orchestrating implementor and reviewer agents in parallel, keeping human ownership of review, QA, and merge decisions"
         }
       ]
     },

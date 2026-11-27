@@ -9,7 +9,7 @@
   "basics": {
     "name": "Junaid Rasheed",
     "label": "Software Engineer",
-    "summary": "Software Engineer specialising in Haskell and TypeScript. From 2025 to 2026 I worked on RealFi, a yield-bearing stablecoin on Cardano and Ethereum, first at Input Output Global (IOG) and then at RealFi itself after it spun out and my role transferred with it. I owned a partner SDK, led smart-contract audit remediation, and built rewards, indexing, and treasury infrastructure. Previously led engineering teams at PRODA, delivering high-impact systems that drove measurable business outcomes. PhD in Computer Science with published research on automated verification of floating-point programs.",
+    "summary": "Software Engineer specialising in Haskell and TypeScript. From 2025 to 2026 I worked on RealFi, a yield-bearing stablecoin on Cardano and Ethereum, first at Input Output Group (IOG) and then at RealFi itself after it spun out and my role transferred with it. I owned a partner SDK, led smart-contract audit remediation, and built rewards, indexing, and treasury infrastructure. Previously led engineering teams at PRODA, delivering high-impact systems that drove measurable business outcomes. PhD in Computer Science with published research on automated verification of floating-point programs.",
     "email": "jrasheed178@gmail.com",
     "phone": "+44 77 414 85386",
     "location": "United Kingdom",
@@ -32,7 +32,7 @@
       "startDate": "July 2025",
       "endDate": "November 2026",
       "current": false,
-      "note": "Joined Input Output Global (IOG) in July 2025; role transferred under TUPE in August 2026, with continuous employment.",
+      "note": "Joined Input Output Group (IOG) in July 2025; role transferred under TUPE in August 2026, with continuous employment.",
       "highlights": [
         "Owned RealFi's Partner SDK end to end, including the public API, network-aware versioning, release governance, automated publishing, testing, and documentation. Managed engineering relationships with 10+ partner companies, shipping frequent releases with zero partner outages by classifying every change by its impact on partners, moving partners onto compatible releases before breaking changes shipped, and publishing migration guides.",
         "Led remediation of multiple external audits of the EVM stablecoin ahead of its Ethereum mainnet launch: triaging findings, agreeing fixes with the team, delegating implementation, and reviewing each fix through QA and release. Every finding was resolved, and the contract test suite grew by over 20% to prevent regressions.",

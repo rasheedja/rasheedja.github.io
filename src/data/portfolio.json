@@ -9,7 +9,7 @@
   "basics": {
     "name": "Junaid Rasheed",
     "label": "Software Engineer",
-    "summary": "Software Engineer specialising in Haskell and TypeScript. From 2025 to 2026 I was part of the founding engineering team at RealFi that built and launched USDrf, a stablecoin backed by real-world assets on Cardano and Ethereum, and sUSDrf, its yield-bearing staked form. I joined through Input Output Group (IOG) and moved to RealFi when it spun out and my role transferred with it. I owned a partner SDK, led smart-contract audit remediation, and built rewards, indexing, and treasury infrastructure. Previously led engineering teams at PRODA, delivering high-impact systems that drove measurable business outcomes. PhD in Computer Science with published research on automated verification of floating-point programs.",
+    "summary": "Senior software engineer with 8+ years of Haskell and an AdaCore-sponsored PhD in formal verification. From 2025 to 2026 I was on the founding engineering team that built and launched USDrf, a stablecoin backed by real-world assets, and sUSDrf, its yield-bearing staked form, working in Go, TypeScript, Haskell and smart contracts. I joined through Input Output Group (IOG) and moved with the product when RealFi spun out. Previously Engineering Lead at PRODA, building ETL systems in Haskell and TypeScript. PhD in Computer Science with published research on automated verification of floating-point programs.",
     "email": "jrasheed178@gmail.com",
     "phone": "+44 77 414 85386",
     "location": "United Kingdom",
@@ -26,25 +26,22 @@
   },
   "work": [
     {
-      "company": "RealFi (via WorkCo UK Ltd)",
+      "company": "Input Output Group (IOG) / RealFi",
       "position": "Software Engineer",
       "location": "United Kingdom",
       "startDate": "July 2025",
       "endDate": "November 2026",
       "current": false,
-      "note": "Joined Input Output Group (IOG) in July 2025; role transferred under TUPE in August 2026.",
+      "note": "Moved with USDrf when RealFi spun out of IOG in Aug 2026 (employer of record: WorkCo UK Ltd).",
       "highlights": [
         "Joined the founding engineering team that built and launched USDrf, a stablecoin backed by real-world assets (~$5.6M in reserves, Nov 2026), and sUSDrf, its yield-bearing staked form.",
-        "Owned RealFi's Partner SDK end to end, including the public API, network-aware versioning, release governance, automated publishing, testing, and documentation. Managed engineering relationships with 10+ partner companies, shipping frequent releases with zero partner outages by classifying every change by its impact on partners, moving partners onto compatible releases before breaking changes shipped, and publishing migration guides.",
-        "Led remediation of multiple external audits of the EVM stablecoin ahead of its Ethereum mainnet launch: triaging findings, agreeing fixes with the team, delegating implementation, and reviewing each fix through QA and release. Every finding was resolved, and the contract test suite grew by over 20% to prevent regressions.",
-        "Led the insourcing of RealFi's AWS platform, rebuilding CloudFormation stacks in a clean account and establishing the CI-gated mainnet deployment process with reproducible artefacts, cold-start runbooks, and end-to-end alerting. Later security-hardened the pipeline with least-privilege CI credentials and deploy-time governance checks.",
-        "Built a rewards-event data platform on S3, Dagster, Parquet, and Snowflake with roughly five-minute end-to-end attribution latency, and extended identity resolution from single-key wallets to multisig actors.",
-        "Prepared the rewards platform for its public mainnet launch by replacing Blockfrost with self-hosted Cardano indexing (cardano-node and db-sync with PostgreSQL on EC2, deployed with CloudFormation and monitored with CloudWatch). Right-sizing halved the projected infrastructure cost, and a side-by-side cutover avoided any data gaps or downtime.",
-        "Led an overhaul of the internal treasury console, unifying mint and redemption workflows across Cardano and Ethereum with multisig propose-and-execute flows and fail-closed on-chain checks.",
-        "Built a serverless service (AWS Lambda, EventBridge, CloudFormation) that automates routine treasury operations under least-privilege permissions, with kill switches and end-to-end alerting.",
-        "Led a production-readiness assessment and rebuild of inherited EVM–Cardano bridge software, migrating eight validators from Plutus V2 to Aiken V3, implementing cryptographic proof verification, and adding 200+ automated tests. The risk assessment informed the choice of an alternative production architecture.",
-        "Wrote the initial implementation of an EVM version of RealFi's stablecoin, including an ERC-4626 vault and its indexing infrastructure, later adapted into the contracts for RealFi's Ethereum stablecoin.",
-        "Developed a property-based test suite for Djed's Plutus smart contracts, generating hundreds of adversarial transaction scenarios with precise validator failure assertions."
+        "Owned RealFi's TypeScript Partner SDK end to end: public API, network-aware versioning, release governance, automated publishing, testing and documentation. Managed engineering relationships with 10+ partner companies, shipping frequent releases with zero partner outages by classifying every change by partner impact, moving partners onto compatible releases before breaking changes, and publishing migration guides.",
+        "Wrote the initial EVM implementation of RealFi's stablecoin in Solidity, including an ERC-4626 vault, with TypeScript indexing, later adapted for production. Then led remediation of multiple external audits before the Ethereum mainnet launch: triaging findings, agreeing fixes with the team, delegating implementation, and reviewing each fix through QA and release. All findings were resolved and the contract test suite grew by over 20%.",
+        "Led a production-readiness review of an EVM–Cardano bridge built by an external vendor, then remediated it: migrated eight validators from Plutus V2 to Aiken V3, implemented cryptographic proof verification, updated its Haskell off-chain code and added 200+ automated tests. Recommended switching to a partner-built bridge instead, which RealFi adopted.",
+        "Wrote a Haskell QuickCheck test suite for the Plutus contracts of Djed, a stablecoin protocol developed by IOG, generating hundreds of adversarial transactions and asserting the exact validator failure for each.",
+        "Brought RealFi's AWS platform in-house: rebuilt the CloudFormation stacks in a dedicated account and set up the CI-gated mainnet deployment process with reproducible artefacts, cold-start runbooks and end-to-end alerting, later hardening it with least-privilege CI credentials and deploy-time governance checks.",
+        "Built the rewards data platform in Python (Dagster, S3, Parquet, Snowflake) with about five-minute end-to-end attribution latency, extending identity resolution from single-key wallets to multisig holders. Prepared it for public mainnet by replacing Blockfrost with a self-hosted Go indexer; right-sizing its infrastructure halved projected cost, and a side-by-side cutover avoided data gaps and downtime.",
+        "Led an overhaul of the internal treasury console and its Go backend, unifying mint and redemption workflows across Cardano and Ethereum with multisig propose-and-execute flows and fail-closed on-chain checks. Also built a serverless service (AWS Lambda, EventBridge) that automates routine treasury operations under least-privilege permissions, with kill switches and end-to-end alerting."
       ]
     },
     {
@@ -67,11 +64,11 @@
       "endDate": "April 2025",
       "current": false,
       "highlights": [
-        "Designed and implemented automated OpenAPI spec generators for our Haskell monolith, reducing lead times from 6–7 days to 3–4 days for new TypeScript teams. This work directly contributed to the creation of several high-impact TypeScript services, generating new sales opportunities and increasing ARR.",
-        "Developed an automated versioning and publishing system for our generated specs that integrates with our CI/CD pipelines, ensuring seamless deployments and consistency across services.",
-        "Spearheaded a scalable greenfield TypeScript project to replace an outdated ETL automation system. Reduced processing times from 5 minutes to 1 minute, with around 30% of all data uploads now processed by the new service. Reliability improved significantly, reducing the failure rate to less than 1%.",
-        "Built a robust SFTP-based ingestion service using GCP (with GCS for storage and a TypeScript Cloud Run function) deployed via Terraform and GitHub Actions. Collaborated closely with Business Analysts, product managers, and clients.",
-        "Implemented k6 load testing with TypeScript to automate testing of our main Haskell service. Identified performance bottlenecks, leading to a 10–20% reduction in ingestion times and enabling a 240% increase in data throughput."
+        "Built automated OpenAPI spec generators for the Haskell monolith, halving ticket cycle time for the TypeScript teams building against its API and unblocking several new services.",
+        "Developed an automated versioning and publishing system for the generated specs, integrated with the CI/CD pipelines for consistent deployments across services.",
+        "Led a greenfield TypeScript replacement for the legacy ETL automation system, which took on about 30% of all data uploads: processing time fell from 5 minutes to 1, the failure rate fell below 1%, and the SLA for machine-generated files was cut from 48 to 24 hours.",
+        "Built an SFTP-based ingestion service using GCP (with GCS for storage and a TypeScript Cloud Run function) deployed via Terraform and GitHub Actions, designed with business analysts, product managers, and clients.",
+        "Implemented k6 load testing with TypeScript to automate testing of the main Haskell service. Identified performance bottlenecks, leading to a 10–20% reduction in ingestion times and a 240% increase in data throughput."
       ]
     },
     {
@@ -108,7 +105,7 @@
       "startDate": "October 2018",
       "endDate": "March 2023",
       "location": "United Kingdom",
-      "description": "Sponsored by AdaCore. Thesis titled \"Automatic Numerical Proving for Auto-active Verification of Floating-Point Programs\". Developed performant novel methods for automatic numerical solving, implemented in LPPaver and PropaFP."
+      "description": "Sponsored by AdaCore. Thesis titled \"Automatic Numerical Solving for Auto-active Verification of Floating-Point Programs\". Developed novel methods for automatic numerical solving, implemented in LPPaver and PropaFP."
     },
     {
       "institution": "Aston University",
@@ -117,8 +114,8 @@
       "startDate": "October 2014",
       "endDate": "July 2018",
       "location": "United Kingdom",
-      "grade": "First Class (83%)",
-      "description": "Received the Best Student Award for the highest performance among my cohort in the final year."
+      "grade": "First-Class Honours (83%)",
+      "description": "Received the Best Student Award for the highest performance in the final-year cohort."
     }
   ],
   "skills": [
@@ -229,7 +226,7 @@
         },
         {
           "name": "Blockchain Development",
-          "description": "Cardano (Plutus, Aiken, db-sync), EVM (ERC-4626, Safe multisig), stablecoins, smart-contract audit remediation"
+          "description": "Cardano (Plutus, Aiken, db-sync), EVM (Solidity, ERC-4626, Safe multisig), stablecoins, smart-contract audit remediation"
         },
         {
           "name": "Event-Driven Architecture",
@@ -237,7 +234,7 @@
         },
         {
           "name": "Formal Verification",
-          "description": "PhD research in automated verification of floating-point programs, with experience in numerical proving, property-based testing, and protocol invariants"
+          "description": "PhD research in automated verification of floating-point programs (SPARK/Ada), with experience in numerical proving and property-based testing; also familiar with Lean, Rocq and Isabelle"
         },
         {
           "name": "Full Stack Development",
@@ -369,11 +366,11 @@
   "publications": [
     {
       "type": "thesis",
-      "title": "Automatic Numerical Proving for Auto-active Verification of Floating-Point Programs",
+      "title": "Automatic Numerical Solving for Auto-active Verification of Floating-Point Programs",
       "authors": ["Junaid Rasheed"],
       "venue": "PhD Thesis, Aston University",
       "year": "2022",
-      "description": "Developed novel methods for automatic numerical proving and auto-active verification of floating-point programs. The research produced two open-source tools: LPPaver for automated proving of nonlinear real arithmetic, and PropaFP for verification of floating-point programs.",
+      "description": "Developed novel methods for automatic numerical solving and auto-active verification of floating-point programs. The research produced two open-source tools: LPPaver for automated proving of nonlinear real arithmetic, and PropaFP for verification of floating-point programs.",
       "links": {
         "pdf": "https://publications.aston.ac.uk/id/eprint/44692/1/RASHEED_JUNAID_ALI_2022.pdf"
       }

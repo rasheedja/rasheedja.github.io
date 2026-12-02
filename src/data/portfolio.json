@@ -279,7 +279,7 @@
   "projects": [
     {
       "name": "PropaFP",
-      "description": "A state-of-the-art tool for auto-active verification of floating-point programs. Uses a novel process combining symbolic simplifications, interval arithmetic, and nonlinear real provers to verify numerical programs against tight error bounds.",
+      "description": "A state-of-the-art tool for auto-active verification of SPARK/Ada floating-point programs. Built as a compiler from verification conditions to the input languages of several nonlinear real provers, combining symbolic simplifications and interval arithmetic to verify numerical programs against tight error bounds.",
       "url": "https://github.com/rasheedja/PropaFP",
       "language": "Haskell",
       "stars": 8,
@@ -288,6 +288,7 @@
         "formal-methods",
         "floating-point",
         "verification",
+        "compilers",
         "mathematics"
       ]
     },

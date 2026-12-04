@@ -334,7 +334,7 @@
       "description": "A collection of Haskell libraries for building Cardano applications. Includes coin selection, transaction balancing, a minimal wallet implementation, mockchain for testing, and a CLI tool for transaction analysis.",
       "url": "https://github.com/j-mueller/sc-tools",
       "language": "Haskell",
-      "stars": 18,
+      "stars": 19,
       "role": "contributor",
       "topics": [
         "cardano",
@@ -350,7 +350,7 @@
       "description": "A Haskell library for Approximating Exact Real Numbers (AERN) based on interval computation. Provides arbitrary-precision real number arithmetic with guaranteed error bounds.",
       "url": "https://github.com/michalkonecny/aern2",
       "language": "Haskell",
-      "stars": 25,
+      "stars": 26,
       "role": "contributor",
       "topics": ["exact-real-arithmetic", "interval-arithmetic", "haskell"]
     },
